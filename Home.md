@@ -2,7 +2,7 @@ as you can see that this is a Wiki page. writen with Markdown on github. I'am A 
 
 this is a test code paragraph
 
-```react
+```js
 import React from 'react';
 
 const App = props => {
