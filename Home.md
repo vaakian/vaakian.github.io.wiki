@@ -1,1 +1,1 @@
-Welcome to the issue-blog wiki!
+as you can see that this is a Wiki page. writen with Markdown on github. I'am A Sencond-year University Student, about to be a real programmer(not a software engineer).
